@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Minecraft Staff Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  :root {
+    --bg-main: #0b0f14;
+    --bg-card: #151c25;
+    --green: #3aff6f;
+    --blue: #4cc9f0;
+    --purple: #b517ff;
+    --orange: #ff9f1c;
+    --red: #ff4d6d;
+    --text-main: #eaf6ff;
+    --text-muted: #9bb1c9;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: radial-gradient(circle at top, #101826, #05070a);
+    color: var(--text-main);
+  }
+
+  header {
+    background: linear-gradient(135deg, var(--green), var(--blue), var(--purple));
+    padding: 70px 20px;
+    text-align: center;
+    color: #05070a;
+  }
+
+  header h1 {
+    font-size: 44px;
+    margin-bottom: 10px;
+  }
+
+  header p {
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  .container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 50px 20px;
+  }
+
+  section {
+    margin-bottom: 70px;
+  }
+
+  h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    background: linear-gradient(90deg, var(--green), var(--blue));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .about {
+    background: linear-gradient(135deg, #141c2b, #0f1520);
+    padding: 35px;
+    border-radius: 16px;
+    line-height: 1.7;
+    box-shadow: 0 0 25px rgba(0,0,0,0.4);
+  }
+
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+  }
+
+  .stat {
+    padding: 30px;
+    border-radius: 18px;
+    text-align: center;
+    color: #05070a;
+    font-weight: 700;
+  }
+
+  .stat.green { background: linear-gradient(135deg, #2aff7a, #00c853); }
+  .stat.blue { background: linear-gradient(135deg, #4cc9f0, #4361ee); }
+  .stat.purple { background: linear-gradient(135deg, #b517ff, #7209b7); }
+  .stat.orange { background: linear-gradient(135deg, #ffb703, #fb8500); }
+
+  .stat h3 {
+    font-size: 34px;
+    margin: 0;
+  }
+
+  .stat p {
+    margin-top: 10px;
+    font-size: 15px;
+  }
+
+  .experience {
+    display: grid;
+    gap: 30px;
+  }
+
+  .job {
+    background: var(--bg-card);
+    padding: 30px;
+    border-radius: 18px;
+    border-left: 6px solid;
+    box-shadow: 0 0 20px rgba(0,0,0,0.35);
+  }
+
+  .job.owner { border-color: var(--orange); }
+  .job.admin { border-color: var(--red); }
+  .job.mod { border-color: var(--green); }
+  .job.helper { border-color: var(--blue); }
+
+  .job h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+  }
+
+  .job span {
+    font-size: 14px;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+
+  .job ul {
+    margin-top: 18px;
+    padding-left: 20px;
+  }
+
+  .job li {
+    margin-bottom: 10px;
+  }
+
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .skill {
+    padding: 12px 18px;
+    border-radius: 30px;
+    background: linear-gradient(135deg, var(--purple), var(--blue));
+    color: #05070a;
+    font-weight: 700;
+    font-size: 14px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 35px;
+    color: var(--text-muted);
+    font-size: 14px;
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Your Minecraft IGN</h1>
+  <p>Owner • Administrator • Moderator • Helper</p>
+</header>
+
+<div class="container">
+
+  <!-- ABOUT -->
+  <section>
+    <h2>About Me</h2>
+    <div class="about">
+      I am a highly experienced Minecraft staff member and server owner with hands-on knowledge
+      of community management, staff leadership, and server moderation. I have worked across
+      multiple staff tiers and understand how to balance fair rule enforcement with maintaining
+      a fun and welcoming player experience.
+      <br><br>
+      I am calm under pressure, organized, and committed to professionalism, whether assisting
+      players, managing staff teams, or overseeing full server operations.
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section>
+    <h2>Staffing Overview</h2>
+    <div class="stats">
+      <div class="stat green">
+        <h3>4+</h3>
+        <p>Servers Staffed</p>
+      </div>
+      <div class="stat blue">
+        <h3>4</h3>
+        <p>Roles Held</p>
+      </div>
+      <div class="stat purple">
+        <h3>Owner</h3>
+        <p>Highest Position</p>
+      </div>
+      <div class="stat orange">
+        <h3>Leadership</h3>
+        <p>Staff & Community Focused</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section>
+    <h2>Staff Experience</h2>
+    <div class="experience">
+
+      <div class="job owner">
+        <h3>Enchantia</h3>
+        <span>Owner</span>
+        <ul>
+          <li>Founded and managed the Enchantia Minecraft server</li>
+          <li>Oversaw all server operations and development decisions</li>
+          <li>Recruited, trained, and supervised staff members</li>
+          <li>Handled high-level player issues and community direction</li>
+        </ul>
+      </div>
+
+      <div class="job admin">
+        <h3>PorEarth</h3>
+        <span>Administrator</span>
+        <ul>
+          <li>Managed staff coordination and server operations</li>
+          <li>Resolved escalated player disputes</li>
+          <li>Ensured consistent rule enforcement</li>
+          <li>Maintained server organization and structure</li>
+        </ul>
+      </div>
+
+      <div class="job mod">
+        <h3>MineWave</h3>
+        <span>Junior Moderator</span>
+        <ul>
+          <li>Moderated chat and gameplay</li>
+          <li>Handled player reports and punishments</li>
+          <li>Assisted players with issues</li>
+          <li>Supported senior moderation staff</li>
+        </ul>
+      </div>
+
+      <div class="job helper">
+        <h3>ColorSMP</h3>
+        <span>Helper</span>
+        <ul>
+          <li>Assisted new and existing players</li>
+          <li>Answered server and gameplay questions</li>
+          <li>Maintained a welcoming environment</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Skills & Strengths</h2>
+    <div class="skills">
+      <div class="skill">Server Ownership</div>
+      <div class="skill">Staff Leadership</div>
+      <div class="skill">Administration</div>
+      <div class="skill">Player Moderation</div>
+      <div class="skill">Conflict Resolution</div>
+      <div class="skill">Community Management</div>
+      <div class="skill">Professional Conduct</div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  © 2026 • Minecraft Staff Portfolio
+</footer>
+
+</body>
+</html>
